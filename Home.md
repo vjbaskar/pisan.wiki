@@ -8,7 +8,7 @@ Any software package needed for the command such as bwa, macs2 etc
 
 R: 
 `library(DESeq2)
-`library(rtracklayer)
-`library(GenomicFeatures)
-`library(WriteXLS)
-`library(getopt)`
+library(rtracklayer)
+library(GenomicFeatures)
+library(WriteXLS)
+library(getopt)`
